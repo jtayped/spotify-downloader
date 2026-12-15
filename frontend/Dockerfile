@@ -1,7 +1,7 @@
 # frontend/Dockerfile
 
 # --- Stage 1: Tygo Generation ---
-FROM golang:1.25-alpine AS tygo-gen
+FROM golang:1.26-alpine AS tygo-gen
 
 WORKDIR /workspace
 

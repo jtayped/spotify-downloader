@@ -27,7 +27,7 @@ two limits are enforced globally rather than per job: `MAX_CONCURRENT_DOWNLOADS`
 
 ## stack
 
-go 1.25 with echo v4, gorilla/websocket and zmb3/spotify on the backend. next.js 15 (app router) with react 19, tanstack query, tailwind v4 and base-ui/radix primitives on the frontend. yt-dlp and ffmpeg are shelled out to. nginx sits in front of both containers.
+go 1.26 with echo v4, gorilla/websocket and zmb3/spotify on the backend. next.js 15 (app router) with react 19, tanstack query, tailwind v4 and base-ui/radix primitives on the frontend. yt-dlp and ffmpeg are shelled out to. nginx sits in front of both containers.
 
 shared types live in `backend/models/types.go` and are generated into `frontend/src/types/api.ts` with tygo. don't edit the generated file.
 
